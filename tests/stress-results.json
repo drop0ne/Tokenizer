@@ -1,0 +1,97 @@
+{
+  "platform": "Linux",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "results": [
+    {
+      "case": "single_run",
+      "language": "C",
+      "input_bytes": 67108865,
+      "requested_vocab": 266,
+      "learned_vocab": 264,
+      "seconds": 2.6615,
+      "sampled_peak_KiB": 672,
+      "model_sha256": "3246d2d837ba28e1feed0e99e7048b50c8995ad86c633562d6f314a7d8f76ac7"
+    },
+    {
+      "case": "single_run",
+      "language": "C++",
+      "input_bytes": 67108865,
+      "requested_vocab": 266,
+      "learned_vocab": 264,
+      "seconds": 4.6728,
+      "sampled_peak_KiB": 1744,
+      "model_sha256": "3246d2d837ba28e1feed0e99e7048b50c8995ad86c633562d6f314a7d8f76ac7"
+    },
+    {
+      "case": "single_run",
+      "language": "Python",
+      "input_bytes": 67108865,
+      "requested_vocab": 266,
+      "learned_vocab": 264,
+      "seconds": 82.6291,
+      "sampled_peak_KiB": 15748,
+      "model_sha256": "3246d2d837ba28e1feed0e99e7048b50c8995ad86c633562d6f314a7d8f76ac7"
+    },
+    {
+      "case": "multilingual",
+      "language": "C",
+      "input_bytes": 8388625,
+      "requested_vocab": 276,
+      "learned_vocab": 275,
+      "seconds": 1.696,
+      "sampled_peak_KiB": 676,
+      "model_sha256": "f5cd27c8171380f32c71664dc87d8ac8e952aec2be15be6e5d756ab26f17e165"
+    },
+    {
+      "case": "multilingual",
+      "language": "C++",
+      "input_bytes": 8388625,
+      "requested_vocab": 276,
+      "learned_vocab": 275,
+      "seconds": 2.4467,
+      "sampled_peak_KiB": 1744,
+      "model_sha256": "f5cd27c8171380f32c71664dc87d8ac8e952aec2be15be6e5d756ab26f17e165"
+    },
+    {
+      "case": "multilingual",
+      "language": "Python",
+      "input_bytes": 8388625,
+      "requested_vocab": 276,
+      "learned_vocab": 275,
+      "seconds": 46.2393,
+      "sampled_peak_KiB": 14680,
+      "model_sha256": "f5cd27c8171380f32c71664dc87d8ac8e952aec2be15be6e5d756ab26f17e165"
+    },
+    {
+      "case": "all_bytes",
+      "language": "C",
+      "input_bytes": 2097229,
+      "requested_vocab": 262,
+      "learned_vocab": 262,
+      "seconds": 0.1935,
+      "sampled_peak_KiB": 688,
+      "model_sha256": "28d444412e709204a4d0a62be1e0b49abe3543ff90f97b5cdfe64b101f1dbfd4"
+    },
+    {
+      "case": "all_bytes",
+      "language": "C++",
+      "input_bytes": 2097229,
+      "requested_vocab": 262,
+      "learned_vocab": 262,
+      "seconds": 0.3383,
+      "sampled_peak_KiB": 1756,
+      "model_sha256": "28d444412e709204a4d0a62be1e0b49abe3543ff90f97b5cdfe64b101f1dbfd4"
+    },
+    {
+      "case": "all_bytes",
+      "language": "Python",
+      "input_bytes": 2097229,
+      "requested_vocab": 262,
+      "learned_vocab": 262,
+      "seconds": 3.1632,
+      "sampled_peak_KiB": 12140,
+      "model_sha256": "28d444412e709204a4d0a62be1e0b49abe3543ff90f97b5cdfe64b101f1dbfd4"
+    }
+  ]
+}
