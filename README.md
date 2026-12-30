@@ -1,5 +1,11 @@
 # Tokenizer 0.3.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 Pick the interface that fits your project. Each language has its own implementation.
 The two tools run independently, require no external packages and make no network calls.
 
